@@ -1,5 +1,5 @@
 Welcome to the kezia-js wiki!
-` for (var i = 0; i < dataArray.length; i++) {
+ for (var i = 0; i < dataArray.length; i++) {
                 var data = dataArray[i];
 
                 var dimension = data[dimensionInd];
@@ -17,4 +17,4 @@ Welcome to the kezia-js wiki!
                 if (fact > this.maxValue) {
                     this.maxValue = fact;
                 }
-            }`
+            }
